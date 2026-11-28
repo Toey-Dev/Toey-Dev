@@ -26,11 +26,7 @@ operations with database integration. <br>
 *  Familiar with MySQL and PostgreSQL for backend data management and building
 scalable application features. <br>
 *  Conducted software testing, including test case creation and API testing, incorporating
-user feedback to improve application quality. <br> <!--
-*  Worked as a Junior Pentester in the Royal Thai Army, performing web application
-penetration testing based on security best practices. <br> 
-*  Developed and enhanced a website for the Samaedam Metropolitan Police Bureau,
-aligning functionality with user and organizational requirements. <br> --!>
+user feedback to improve application quality. <br>
 *  Experienced in designing mobile application UX/UI, including the Cast Tracking module
 for an Excise Department application, from wireframing to mockups and usability
 improvements. <br>
